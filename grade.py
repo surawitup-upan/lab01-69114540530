@@ -27,3 +27,5 @@ if __name__ == "__main__":
 # Update to_grade documentation
 
 # Update is_pass documentation
+
+# Update average documentation
