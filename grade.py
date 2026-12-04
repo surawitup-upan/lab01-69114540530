@@ -24,8 +24,13 @@ if __name__ == "__main__":
     scores = [85, 72, 64, 91]
     print("Average:", average(scores))
     print("Grade:", to_grade(average(scores)))
+<<<<<<< HEAD
 # Update to_grade documentation
 
 # Update is_pass documentation
 
 # Update average documentation
+=======
+
+# update feature branch
+>>>>>>> origin/feature-69114540567
