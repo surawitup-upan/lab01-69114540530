@@ -25,3 +25,5 @@ if __name__ == "__main__":
     print("Average:", average(scores))
     print("Grade:", to_grade(average(scores)))
 # Update to_grade documentation
+
+# Update is_pass documentation
