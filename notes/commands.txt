@@ -1,0 +1,5 @@
+git clone https://github.com/surawitup-upan/lab01-69114540530.git
+git status
+git add .
+git commit -m "Add notes/commands.txt"
+git push
